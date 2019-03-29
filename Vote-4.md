@@ -13,7 +13,7 @@
 
 | key | sponsor | option |
 | --- | ------- | ------ |
-| A | @flaxscrip | OCEAN () |
+| A | @flaxscrip | OCEAN (Open Crypto Equity and Assets Network) |
 | B | @macterra | Aquabit |
 | C | @macterra | Muskox |
 | D | @macterra | Meridion |
