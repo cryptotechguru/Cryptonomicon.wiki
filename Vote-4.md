@@ -20,14 +20,20 @@
 
 ## Votes
 
+| legend |    |
+| :----: | -- |
+| -1     | unacceptable |
+|  0     | neutral/abstain |
+| +1     | acceptable |
+
 | voter\\option |  A |  B |  C |  D |
 | ------------- | -- | -- | -- | -- |
-| @macterra     |  0 |  0 |  0 |  0 |
+| @macterra     | -1 |  0 |  0 | +1 |
 | @flaxscrip    |  0 |  0 |  0 |  0 |
 | voter 3       |  0 |  0 |  0 |  0 |
 | voter 4       |  0 |  0 |  0 |  0 |
 | voter 5       |  0 |  0 |  0 |  0 |
-| **total**     |  0 |  0 |  0 |  0 |
+| **total**     | -1 |  0 |  0 | +1 |
  
 
  
