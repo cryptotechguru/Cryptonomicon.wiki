@@ -1,4 +1,4 @@
-# Vote #4 - Select new name for blockchain project
+# Select new name for blockchain project
 
 ## Metadata
 
