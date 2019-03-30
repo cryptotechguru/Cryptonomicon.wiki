@@ -35,11 +35,11 @@ You may change your vote at any time before the deadline.
 | voter\\option |  A |  B |  C |  D |
 | ------------- | -- | -- | -- | -- |
 | @macterra     | -1 |  0 |  0 | +1 |
-| @flaxscrip    |  0 |  0 |  0 |  0 |
+| @flaxscrip    | -1 |  0 |  0 | +1 |
 | voter 3       |  0 |  0 |  0 |  0 |
 | voter 4       |  0 |  0 |  0 |  0 |
 | voter 5       |  0 |  0 |  0 |  0 |
-| **total**     | -1 |  0 |  0 | +1 |
+| **total**     | -2 |  0 |  0 | +2 |
  
 
  
