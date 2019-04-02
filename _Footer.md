@@ -1,0 +1,1 @@
+This page falls under the jurisdiction of [Crpytonomicon](https://cryptotechguru.github.io/Cryptonomicon/).
