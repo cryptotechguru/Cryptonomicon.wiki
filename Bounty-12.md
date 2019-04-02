@@ -25,6 +25,10 @@ Before we bring on additional players the following mechanisms and content shoul
 * Rules for joining the game (player-space repos)
 * Rules for multi-votes
 * Rules for bounties
+* Player role
+* Gatekeeper role
+* Keymaster role
+* Treasurer role
 
 ## Bounty (Treasurer)
 
