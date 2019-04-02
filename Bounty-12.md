@@ -1,10 +1,10 @@
-# Fork blockchain project repos
+# Launch Cryptonomicon game
 
 ## Metadata
 
 | key | value |
 | --- | ----- |
-| issue/discussion | [#10](https://github.com/cryptotechguru/Cryptonomicon/issues/10) |
+| issue/discussion | [#10](https://github.com/cryptotechguru/Cryptonomicon/issues/12) |
 | [Gatekeeper](https://cryptotechguru.github.io/Cryptonomicon/Roles/Gatekeeper) | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
 | [Keymaster](https://cryptotechguru.github.io/Cryptonomicon/Roles/Keymaster)   | [@macterra](https://macterra.github.io/macterra-space/) |
 | [Treasurer](https://cryptotechguru.github.io/Cryptonomicon/Roles/Treasurer)   | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
@@ -12,13 +12,19 @@
 
 ## Requirements (Gatekeeper)
 
-1. Fork the [Equibit](https://github.com/Equibit) blockchain source code so we can continue development independently.
+1. Develop the game to a point where we can bring in new players from outside Cryptotech.
 
 ## Estimate (Keymaster)
 
 | size | hours (P50/P90) | bounty (BTC) |
 | ---- | --------------- | ------------ |
 | L    | 20/40           | 0.5          |
+
+Before we bring on additional players the following mechanisms and content should be in place:
+* Projects pages (depends on [#11](https://github.com/cryptotechguru/Cryptonomicon/issues/11))
+* Rules for joining the game (player-space repos)
+* Rules for multi-votes
+* Rules for bounties
 
 ## Bounty (Treasurer)
 
