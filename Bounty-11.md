@@ -18,7 +18,7 @@
 
 | size | hours (P50/P90) | bounty (BTC) |
 | ---- | --------------- | ------------ |
-| L    | 20/40           | 0.5          |
+| L    | 40/80           | 1.0          |
 
 I will build a wiki describing and relating the following projects:
 * Cryptonomicon - an umbrella governance project with the goal of "Decentralizing the Singularity"
