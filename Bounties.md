@@ -2,7 +2,7 @@
 
 | Bounty | Status | Discussion|
 | ------ | ------ | ------- |
-| [[Bounty-10]] | WIP | [Fork blockchain project repos](https://github.com/cryptotechguru/Cryptonomicon/issues/10) |
+| [[Bounty-10]] | Proposed| [Fork blockchain project repos](https://github.com/cryptotechguru/Cryptonomicon/issues/10) |
 
 ## legend
 
