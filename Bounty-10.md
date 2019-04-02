@@ -41,5 +41,9 @@ Estimate will include getting a continuous build of the core repo working on [Tr
 
 ## Bounty (Treasurer)
 
+* Address: (private)
+* Currency Network: BTC
+* Status: Full
+
 ## Deliverables (Keymaster)
 
