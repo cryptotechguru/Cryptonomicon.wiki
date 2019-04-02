@@ -20,6 +20,13 @@
 | ---- | --------------- | ------------ |
 | L    | 20/40           | 0.5          |
 
+I will build a wiki describing and relating the following projects:
+* Cryptonomicon - an umbrella governance project with the goal of "Decentralizing the Singularity"
+* OCEAN - a new blockchain ledger for equity assets
+* Meridion - a system for managing git projects with a Nomicon
+* Castle-in-the-Cloud - a DIY sovereign server
+
+
 ## Bounty (Treasurer)
 
 ## Deliverables (Keymaster)
