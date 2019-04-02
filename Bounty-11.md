@@ -1,18 +1,18 @@
-# Fork blockchain project repos
+# Develop project pitches
 
 ## Metadata
 
 | key | value |
 | --- | ----- |
-| issue/discussion | [#10](https://github.com/cryptotechguru/Cryptonomicon/issues/10) |
+| issue/discussion | [#10](https://github.com/cryptotechguru/Cryptonomicon/issues/11) |
 | [Gatekeeper](https://cryptotechguru.github.io/Cryptonomicon/Roles/Gatekeeper) | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
 | [Keymaster](https://cryptotechguru.github.io/Cryptonomicon/Roles/Keymaster)   | [@macterra](https://macterra.github.io/macterra-space/) |
 | [Treasurer](https://cryptotechguru.github.io/Cryptonomicon/Roles/Treasurer)   | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
-| [Project](https://cryptotechguru.github.io/Cryptonomicon/Projects/)    | [OCEAN](https://cryptotechguru.github.io/Cryptonomicon/Projects/OCEAN.html) |
+| [Project](https://cryptotechguru.github.io/Cryptonomicon/Projects/)    | [Cryptonomicon](https://cryptotechguru.github.io/Cryptonomicon/) |
 
 ## Requirements (Gatekeeper)
 
-1. Fork the [Equibit](https://github.com/Equibit) blockchain source code so we can continue development independently.
+1. Create a wiki describing an initial set of Cryptotechguru projects and how they relate.
 
 ## Estimate (Keymaster)
 
