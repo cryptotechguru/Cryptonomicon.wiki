@@ -29,7 +29,7 @@ The [equibit-core](https://github.com/Equibit/equibit-core) repo is standalone, 
 
 The [bfgminer](https://github.com/Equibit/bfgminer-eqb) repo depends on a customized [libblkmaker](https://github.com/Equibit/libblkmaker).
 
-I will also fork the [block explorer](https://github.com/Equibit/explorer) though it is not yet functional. It may be a good base for future development.
+We will also fork the [block explorer](https://github.com/Equibit/explorer) though it is not yet functional. It may be a good base for future development.
 
 Estimate will include getting a continuous build of the core repo working on [Travis-CI](https://travis-ci.org/) and testing the following builds manually:
 * core windows binaries (Visual Studio build)
