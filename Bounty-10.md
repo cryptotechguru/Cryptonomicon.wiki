@@ -1,0 +1,45 @@
+# Fork blockchain project repos
+
+## Metadata
+
+| key | value |
+| --- | ----- |
+| issue/discussion | [#10](https://github.com/cryptotechguru/Cryptonomicon/issues/10) |
+| [Gatekeeper](https://cryptotechguru.github.io/Cryptonomicon/Roles/Gatekeeper) | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
+| [Keymaster](https://cryptotechguru.github.io/Cryptonomicon/Roles/Keymaster)   | [@macterra](https://macterra.github.io/macterra-space/) |
+| [Treasurer](https://cryptotechguru.github.io/Cryptonomicon/Roles/Treasurer)   | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
+| [Project](https://cryptotechguru.github.io/Cryptonomicon/Projects/)    | [OCEAN](https://cryptotechguru.github.io/Cryptonomicon/Projects/OCEAN.html) |
+
+## Requirements (Gatekeeper)
+
+1. Fork the [Equibit](https://github.com/Equibit) blockchain source code so we can continue development independently.
+
+## Estimate (Keymaster)
+
+| size | hours (P50/P90) | bounty (BTC) |
+| ---- | --------------- | ------------ |
+| L    | 20/40           | 0.5          |
+
+There are three major components included:
+1. core node software
+1. block miner
+1. block explorer
+
+The [equibit-core](https://github.com/Equibit/equibit-core) repo is standalone, but there is an associated [docker](https://github.com/Equibit/equibit-core-docker) repo for building the node container and a windows binaries repo that is the target of continuous builds that will also have to be updated.
+
+The [bfgminer](https://github.com/Equibit/bfgminer-eqb) repo depends on a customized [libblkmaker](https://github.com/Equibit/libblkmaker).
+
+I will also fork the [block explorer](https://github.com/Equibit/explorer) though it is not yet functional. It may be a good base for future development.
+
+Estimate will include getting a continuous build of the core repo working on [Travis-CI](https://travis-ci.org/) and testing the following builds manually:
+* core windows binaries (Visual Studio build)
+* core windows binaries (Travis build)
+* core docker container
+* core build from source on Ubuntu
+* miner windows binaries (mingw cross-compile)
+* miner build from source on Ubuntu
+
+## Bounty (Treasurer)
+
+## Deliverables (Keymaster)
+
