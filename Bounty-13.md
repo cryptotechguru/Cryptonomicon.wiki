@@ -14,16 +14,15 @@
 
 1. Select and deploy a multi-sig wallet for bounties financing, payments, and management.
 1. Wallet system should meet the following requirements:
-> 
-  1. recently maintained codebase
-  1. open source with verified compilable codebase
-  1. keys managed locally with simple recovery backup words
-  1. support for multi-sig
-  1. support for spending from selected UTXO
-  1. Donor/Recipient privacy - Giving BTC transactions a modicum of privacy is difficult
-  1. Transaction management - Historical accounting of transactions
-  1. API integration for future automation
-  1. Professionally Hosted for security
+    1. recently maintained codebase
+    1. open source with verified compilable codebase
+    1. keys managed locally with simple recovery backup words
+    1. support for multi-sig
+    1. support for spending from selected UTXO
+    1. Donor/Recipient privacy - Giving BTC transactions a modicum of privacy is difficult
+    1. Transaction management - Historical accounting of transactions
+    1. API integration for future automation
+    1. Professionally Hosted for security
 
 ## Estimate (Keymaster)
 
