@@ -36,4 +36,5 @@
 ## Deliverables (Keymaster)
 
 * Temp address of server >> https://btcpay552438.lndyn.com
+  * recommend adding CNAME btcpay.cryptotech.guru
 * Nodes are synching (opted for accelerated option, will still take 2-3 days)
