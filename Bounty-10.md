@@ -47,3 +47,11 @@ Estimate will include getting a continuous build of the core repo working on [Tr
 
 ## Deliverables (Keymaster)
 
+* [OCEAN](https://github.com/project-ocean) github organization
+  * [core node repo](https://github.com/project-ocean/equibit-core)
+  * [bgminer repo](https://github.com/project-ocean/bfgminer-sha3)
+  * [libblkmaker repo](https://github.com/project-ocean/libblkmaker-sha3)
+  * [block explorer repo](https://github.com/project-ocean/explorer)
+  * [docker repo](https://github.com/project-ocean/equibit-core-docker)
+* [node docker image](https://cloud.docker.com/u/macterra/repository/docker/macterra/ocean-core)
+* [Travis build](https://travis-ci.org/) [![Build Status](https://travis-ci.org/project-ocean/equibit-core.svg?branch=dev)](https://travis-ci.org/project-ocean/equibit-core)
