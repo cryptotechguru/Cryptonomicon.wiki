@@ -18,9 +18,7 @@
 | C | @macterra | Increase premine |
 | D | @macterra | Decrease premine |
 
-## Votes
-
-See [[Multi-vote-instructions]]
+## [[Votes]]
 
 | voter\\option |  A |  B |  C |  D |
 | ------------- | -- | -- | -- | -- |
