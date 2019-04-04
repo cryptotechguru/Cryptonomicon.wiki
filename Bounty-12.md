@@ -34,3 +34,4 @@ Before we bring on additional players the following mechanisms and content shoul
 
 ## Deliverables (Keymaster)
 
+[Cryptonomicon](https://cryptotechguru.github.io/Cryptonomicon/) is ready for new players.
