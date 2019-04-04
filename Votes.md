@@ -14,7 +14,7 @@ You may change your vote at any time before the deadline.
 
 ## Multi-votes
 
-| Vote | Status | Summary |
-| ---: | ------ | ------- |
-| [[Vote 4 ]] | voting | Select |
-| [[Vote 14]] | voting | Decide |
+| Vote | Status | Summary | Result |
+| ---: | ------ | ------- | ------ |
+| [[Vote 4 ]] | voting | Select new name for blockchain project| TBD |
+| [[Vote 14]] | voting | Decide on premine policy | TBD |
