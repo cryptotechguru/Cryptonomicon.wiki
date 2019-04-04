@@ -26,8 +26,15 @@ We will build a wiki describing and relating the following projects:
 * Meridion - a system for managing git projects with a Nomicon
 * Castle-in-the-Cloud - a DIY sovereign server
 
-
 ## Bounty (Treasurer)
 
 ## Deliverables (Keymaster)
+[wiki](https://github.com/cryptotechguru/Projects/wiki) created with these projects:
+* [Nomicon](https://github.com/cryptotechguru/Projects/wiki/Nomicon)
+* [OCEAN](https://github.com/cryptotechguru/Projects/wiki/OCEAN)
+* [Meridion](https://github.com/cryptotechguru/Projects/wiki/Meridion)
+* [Castle-in-the-Cloud](https://github.com/cryptotechguru/Projects/wiki/Castle-in-the-Cloud)
+
+
+
 
