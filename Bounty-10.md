@@ -55,3 +55,4 @@ Estimate will include getting a continuous build of the core repo working on [Tr
   * [docker repo](https://github.com/project-ocean/equibit-core-docker)
 * [node docker image](https://cloud.docker.com/u/macterra/repository/docker/macterra/ocean-core)
 * [Travis build](https://travis-ci.org/) [![Build Status](https://travis-ci.org/project-ocean/equibit-core.svg?branch=dev)](https://travis-ci.org/project-ocean/equibit-core)
+  * [windows binaries repo](https://github.com/project-ocean/windows-binaries/tree/master/node/0.2.1) archives Travis mingw builds
