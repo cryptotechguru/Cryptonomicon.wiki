@@ -18,9 +18,7 @@
 | C | @macterra | Muskox |
 | D | @macterra | Meridion |
 
-## Votes
-
-See [[Multi-vote-instructions]]
+## [[Votes]]
 
 | voter\\option |  A |  B |  C |  D |
 | ------------- | -- | -- | -- | -- |
