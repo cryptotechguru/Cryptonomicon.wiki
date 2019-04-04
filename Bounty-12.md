@@ -4,7 +4,7 @@
 
 | key | value |
 | --- | ----- |
-| issue/discussion | [#10](https://github.com/cryptotechguru/Cryptonomicon/issues/12) |
+| issue/discussion | [#12](https://github.com/cryptotechguru/Cryptonomicon/issues/12) |
 | [Gatekeeper](https://cryptotechguru.github.io/Cryptonomicon/Roles/Gatekeeper) | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
 | [Keymaster](https://cryptotechguru.github.io/Cryptonomicon/Roles/Keymaster)   | [@macterra](https://macterra.github.io/macterra-space/) |
 | [Treasurer](https://cryptotechguru.github.io/Cryptonomicon/Roles/Treasurer)   | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
