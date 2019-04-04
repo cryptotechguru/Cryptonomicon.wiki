@@ -6,7 +6,7 @@
 | --- | ----- |
 | issue    | https://github.com/cryptotechguru/Cryptonomicon/issues/4 |
 | type     | multi-vote |
-| sponsor  | @macterra |
+| sponsor  | [@macterra](https://macterra.github.io/macterra-space) |
 | deadline | 2019.04.19 |
 
 ## Options
