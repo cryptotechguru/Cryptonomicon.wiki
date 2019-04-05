@@ -8,7 +8,9 @@
 ![edit](https://i.imgur.com/a5W2fIi.png)
 When you are done it is OK to commit directly to the master branch:
 ![commit](https://i.imgur.com/OZCJrTc.png)
-1. Publish the repo with [github pages](https://pages.github.com/). The theme has already been set to Hacker for you.
-1. Submit a PR adding your name to the Player roster (or ask a current player to do so on your behalf).
+1. Publish the repo with [github pages](https://pages.github.com/) (on the repo Settings tab). The theme has already been set to Hacker for you.
+![publish](https://i.imgur.com/VNl0Tnx.png)\
+Make a note of the link to your space.
+1. Submit a PR adding your name to the [Player roster](https://cryptotechguru.github.io/Cryptonomicon/Roles/Player/) (or ask a current player to do so on your behalf).
 
 Once the PR is merged, you're in!
