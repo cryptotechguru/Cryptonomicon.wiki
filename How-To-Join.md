@@ -1,7 +1,7 @@
 1. Create github account unless you already have one.
 1. Check out the [Cryptonomicon rules](https://cryptotechguru.github.io/Cryptonomicon/), especially the [Player role](https://cryptotechguru.github.io/Cryptonomicon/Roles/Player/).
 1. Fork the [player-space repo](https://github.com/cryptotechguru/player-space) into your own account.
-1. Rename the repo.
+1. Rename the repo using your own github ID. (e.g. if your github name is `flounder` then name it `flounder-space`)
 1. Edit the README.md
 1. Publish the repo with github pages.
 1. Submit a PR adding your name to the Player roster (or ask a current player to do so on your behalf).
