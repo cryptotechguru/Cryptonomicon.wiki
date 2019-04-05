@@ -1,4 +1,4 @@
-1. Create github account unless you already have one.
+1. [Sign up for a free github account](https://help.github.com/en/articles/signing-up-for-a-new-github-account) unless you already have one.
 1. Check out the [Cryptonomicon rules](https://cryptotechguru.github.io/Cryptonomicon/), especially the [Player role](https://cryptotechguru.github.io/Cryptonomicon/Roles/Player/).
 1. Fork the [player-space repo](https://github.com/cryptotechguru/player-space) into your own account.
 1. Rename the repo using your own github ID. (e.g. if your github name is `flounder` then name it `flounder-space`)
