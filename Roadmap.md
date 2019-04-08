@@ -4,7 +4,7 @@
 
 | Task | Estimate| Bounty |
 | ---- | ------ | -------- |
-| Rebranding | M | 0.25 |
+| Rebranding | L | 0.50 |
 | Block Explorer | L | 0.50 |
 | Stats Site | L | 0.50 |     
 | GUI Wallet (linux) | XL | 1.00 |
