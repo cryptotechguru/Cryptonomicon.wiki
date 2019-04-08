@@ -2,6 +2,8 @@
 
 ## milestone: mainnet
 
+### tasks
+
 | Task | Estimate| Bounty |
 | ---- | ------ | -------- |
 | Rebranding | L | 0.50 |
@@ -15,3 +17,11 @@
 | Testnet (QA) | XL | 1.00 |
 
 ** WIP **
+
+### effort estimate
+
+![effort estimate](https://i.imgur.com/ZKuptr0.png)
+
+### schedule estimate
+
+![schedule estimate](https://i.imgur.com/33bjr4a.png)
