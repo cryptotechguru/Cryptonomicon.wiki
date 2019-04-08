@@ -18,7 +18,7 @@
 
 ** WIP **
 
-### effort estimate
+### effort [estimate](http://estimate.bz/#/edit/603)
 
 ![effort estimate](https://i.imgur.com/ZKuptr0.png)
 
