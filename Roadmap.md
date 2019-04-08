@@ -4,17 +4,17 @@
 
 ### tasks
 
-| Task | Estimate| Bounty |
-| ---- | ------ | -------- |
-| Rebranding | L | 0.50 |
-| Block Explorer | L | 0.50 |
-| Stats Site | L | 0.50 |     
-| GUI Wallet (linux) | XL | 1.00 |
-| GUI Wallet (windows) | L | 0.50 |
-| Modify Premine | L | 0.50 |
-| Improve Difficulty Algorithm | L | 0.50 |
-| Testnet (premine dry run) | XL | 1.00 |
-| Testnet (QA) | XL | 1.00 |
+| Task | Estimate| 
+| ---- | ------ | 
+| Rebranding | L |
+| Block Explorer | L |
+| Stats Site | L | 
+| GUI Wallet (linux) | XL |
+| GUI Wallet (windows) | L | 
+| Modify Premine | L | 
+| Improve Difficulty Algorithm | L |
+| Testnet (premine dry run) | XL |
+| Testnet (QA) | XL |
 
 ** WIP **
 
