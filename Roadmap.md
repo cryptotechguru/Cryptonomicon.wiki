@@ -2,7 +2,7 @@
 
 ## milestone: mainnet
 
-### tasks
+### tasks (WIP)
 
 | Task | Estimate| 
 | ---- | ------ | 
@@ -15,8 +15,6 @@
 | Improve Difficulty Algorithm | L |
 | Testnet (premine dry run) | XL |
 | Testnet (QA) | XL |
-
-** WIP **
 
 ### effort [estimate](http://estimate.bz/#/report/603)
 
