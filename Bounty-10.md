@@ -41,9 +41,9 @@ Estimate will include getting a continuous build of the core repo working on [Tr
 
 ## Bounty (Treasurer)
 
-* Address: (private)
+* Address: https://btcpay552438.lndyn.com/apps/3kUMmjZNx1crPUDbFwZM7giL2noC/crowdfund
 * Currency Network: BTC
-* Status: Full
+* Status: Ready for Work
 
 ## Deliverables (Keymaster)
 
