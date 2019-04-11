@@ -8,7 +8,7 @@
 | [Gatekeeper](https://cryptotechguru.github.io/Cryptonomicon/Roles/Gatekeeper) | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
 | [Keymaster](https://cryptotechguru.github.io/Cryptonomicon/Roles/Keymaster)   | [@macterra](https://macterra.github.io/macterra-space/) |
 | [Treasurer](https://cryptotechguru.github.io/Cryptonomicon/Roles/Treasurer)   | [@flaxscrip](https://flaxscrip.github.io/flaxscrip-space/) |
-| [Project](https://cryptotechguru.github.io/Cryptonomicon/Projects/)    | [OCEAN](https://cryptotechguru.github.io/Cryptonomicon/Projects/OCEAN.html) |
+| [Project](https://cryptotechguru.github.io/Cryptonomicon/Projects/)    | [Cryptonomicon](https://cryptotechguru.github.io/Cryptonomicon/) |
 
 ## Requirements (Gatekeeper)
 
