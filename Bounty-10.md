@@ -43,7 +43,7 @@ Estimate will include getting a continuous build of the core repo working on [Tr
 
 * Address: https://btcpay552438.lndyn.com/apps/3kUMmjZNx1crPUDbFwZM7giL2noC/crowdfund
 * Currency Network: BTC
-* Status: Open
+* Status: Active
 
 ## Deliverables (Keymaster)
 
