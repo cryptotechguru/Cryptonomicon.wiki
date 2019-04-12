@@ -27,7 +27,7 @@ We will build a wiki describing and relating the following projects:
 * Castle-in-the-Cloud - a DIY sovereign server
 
 ## Bounty (Treasurer)
-* Address: https://btcpay552438.lndyn.com/apps/3taMc9biFG3SzMoLhUCHycoeHyXJ/crowdfund
+* Address: https://bounty.cryptotech.guru/apps/3taMc9biFG3SzMoLhUCHycoeHyXJ/crowdfund
 * Currency Network: BTC
 * Status: Open
 
