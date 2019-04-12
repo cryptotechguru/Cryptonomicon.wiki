@@ -31,7 +31,7 @@ Before we bring on additional players the following mechanisms and content shoul
 * Treasurer role
 
 ## Bounty (Treasurer)
-* Address: https://btcpay552438.lndyn.com/apps/2HQyQww3K2b1jGjaEujMzDdin4dC/crowdfund
+* Address: https://bounty.cryptotech.guru/apps/2HQyQww3K2b1jGjaEujMzDdin4dC/crowdfund
 * Network: BTC
 * Status: Active
 
