@@ -12,7 +12,9 @@
 
 ## Requirements (Gatekeeper)
 
-1. Fork the [Equibit](https://github.com/Equibit) blockchain source code so we can continue development independently.
+1. Rebrand user-facing names 
+1. Rebrand internal source code
+1. Rebrand docs
 
 ## Estimate (Keymaster)
 
