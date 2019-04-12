@@ -41,7 +41,7 @@ Estimate will include getting a continuous build of the core repo working on [Tr
 
 ## Bounty (Treasurer)
 
-* Address: https://https://bounty.cryptotech.guru/apps/3kUMmjZNx1crPUDbFwZM7giL2noC/crowdfund
+* Address: https://bounty.cryptotech.guru/apps/3kUMmjZNx1crPUDbFwZM7giL2noC/crowdfund
 * Currency Network: BTC
 * Status: Active
 
