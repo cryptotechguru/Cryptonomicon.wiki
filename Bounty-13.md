@@ -36,7 +36,7 @@ We will
 * verify process with a test bounty
 
 ## Bounty (Treasurer)
-* Address: https://btcpay552438.lndyn.com/apps/KX3myQ5v58jgLjk3x3zYrXUwSCC/crowdfund
+* Address: https://bounty.cryptotech.guru/apps/KX3myQ5v58jgLjk3x3zYrXUwSCC/crowdfund
 * Network: BTC
 * Status: Active
 
