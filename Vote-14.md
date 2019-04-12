@@ -22,12 +22,12 @@
 
 | voter\\option |  A |  B |  C |  D |
 | ------------- | -- | -- | -- | -- |
-| @macterra     |  0 | +1 | -1 | +1 |
+| @macterra     | -1 | +1 | -1 | +1 |
 | @flaxscrip    |  0 |  0 |  0 |  0 |
 | @manfretto    |  0 |  0 |  0 |  0 |
 | @sanchopansa  |  0 |  0 |  0 |  0 |
 | @kinetic-311  |  0 |  0 |  0 |  0 |
-| **total**     |  0 | +1 | -1 | +1 |
+| **total**     | -1 | +1 | -1 | +1 |
  
 
  
