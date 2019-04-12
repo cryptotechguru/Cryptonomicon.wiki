@@ -25,8 +25,8 @@
 | @macterra     | -1 |  0 |  0 | +1 |
 | @flaxscrip    | -1 |  0 |  0 | +1 |
 | @manfretto    |  0 |  0 |  0 |  0 |
-| voter 4       |  0 |  0 |  0 |  0 |
-| voter 5       |  0 |  0 |  0 |  0 |
+| @sanchopansa  |  0 |  0 |  0 |  0 |
+| @kinetic-311  |  0 |  0 |  0 |  0 |
 | **total**     | -2 |  0 |  0 | +2 |
  
 
