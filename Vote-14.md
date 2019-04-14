@@ -27,6 +27,7 @@
 | @manfretto    | -1 | -1 | -1 | +1 |
 | @sanchopansa  |  0 |  0 |  0 |  0 |
 | @kinetic-311  |  0 |  0 |  0 |  0 |
+| @snappaz      |  0 |  0 |  0 |  0 |
 | **total**     | -2 |  0 | -2 | +2 |
  
 
