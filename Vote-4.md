@@ -17,18 +17,20 @@
 | B | @macterra | Aquabit |
 | C | @macterra | Muskox |
 | D | @macterra | Meridion |
+| E | @macterra | Securibit |
+| F | @kinetic-311 | Equibyte|
 
 ## [[Votes]]
 
-| voter\\option |  A |  B |  C |  D |
-| ------------- | -- | -- | -- | -- |
-| @macterra     | -1 |  0 |  0 | +1 |
-| @flaxscrip    | -1 |  0 |  0 | +1 |
-| @manfretto    | -1 |  0 |  0 | +1 |
-| @sanchopansa  |  0 |  0 |  0 |  0 |
-| @kinetic-311  |  0 |  0 |  0 |  0 |
-| @Snappaz      | -1 |  0 |  0 | +1 |
-| **total**     | -4 |  0 |  0 | +4 |
+| voter\\option |  A |  B |  C |  D |  E |  F |
+| ------------- | -- | -- | -- | -- | -- | -- |
+| @macterra     | -1 |  0 |  0 | +1 |  0 |  0 |
+| @flaxscrip    | -1 |  0 |  0 | +1 |  0 |  0 |
+| @manfretto    | -1 |  0 |  0 | +1 |  0 |  0 |
+| @sanchopansa  |  0 |  0 |  0 |  0 |  0 |  0 |
+| @kinetic-311  |  0 |  0 |  0 |  0 |  0 |  0 |
+| @Snappaz      | -1 |  0 |  0 | +1 |  0 |  0 |
+| **total**     | -4 |  0 |  0 | +4 |  0 |  0 |
  
 
  
