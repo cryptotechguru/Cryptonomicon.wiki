@@ -41,3 +41,8 @@ We will
 * Status: Active
 
 ## Deliverables (Keymaster)
+* [BTCPay Server](https://bounty.cryptotech.guru/)
+* [FAQ](https://github.com/macterra/Cryptonomicon/wiki/BTCPay-Server)
+
+### Payment request
+https://bounty.cryptotech.guru/payment-requests/f86d5c74-4d43-4e75-bdd8-c9d6ace8d99a
