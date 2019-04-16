@@ -38,3 +38,6 @@ Before we bring on additional players the following mechanisms and content shoul
 ## Deliverables (Keymaster)
 
 [Cryptonomicon](https://cryptotechguru.github.io/Cryptonomicon/) is ready for new players.
+
+### Payment request
+https://bounty.cryptotech.guru/payment-requests/8089f517-417e-4626-9440-d2c4b5600087
