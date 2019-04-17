@@ -26,9 +26,9 @@ We plan to automate as much of the process as possible through scripting.
 
 ## Bounty (Treasurer)
 
-* Address: https://bounty.cryptotech.guru/TBD
+* Address: https://bounty.cryptotech.guru/apps/4S4HYA3Cxamji8NKaaApdrS4fxfM/crowdfund
 * Currency Network: BTC
-* Status: WIP
+* Status: Open
 
 ## Deliverables (Keymaster)
 
