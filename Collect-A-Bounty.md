@@ -5,6 +5,6 @@ On the Payments Request tab Create a new payment request. The title should be th
 Click Save then View:
 ![payment request](https://i.imgur.com/X3RjdI4.png)
 
-Copy the link then send to the bounty's nominated Treasurer.\
+Copy the link then add it to the Deliverables section of the bounty's wiki page.\
 ...\
 Profit!
