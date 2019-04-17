@@ -14,6 +14,6 @@ Cryptonomicon is a special kind of game based on [Nomic](https://en.wikipedia.or
 
 ## What is the origin of the name?
 
-
+A [Nomicon](https://cryptotechguru.github.io/Cryptonomicon/Nomicon/) is any game that starts with the minimal rule set defined in the [microNomicon](https://cryptotechguru.github.io/Cryptonomicon/Nomicon/microNomicon.html), so all Nomicon games have a common ancestor. The Cryptonomicon game is named after the (highly recommended) [Neal Stephenson novel](https://www.goodreads.com/book/show/816.Cryptonomicon).
 
 
