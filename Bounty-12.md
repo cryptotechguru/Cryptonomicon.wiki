@@ -33,7 +33,7 @@ Before we bring on additional players the following mechanisms and content shoul
 ## Bounty (Treasurer)
 * Address: https://bounty.cryptotech.guru/apps/2HQyQww3K2b1jGjaEujMzDdin4dC/crowdfund
 * Network: BTC
-* Status: Active
+* Status: Paid. (txid: 0e548bb57443da3cb4def3e2f71ce6eb6ab58422474605430bcd8b70d0abb4b0)
 
 ## Deliverables (Keymaster)
 
