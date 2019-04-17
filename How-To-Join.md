@@ -1,1 +1,0 @@
-Moved to [Getting Started](https://cryptotechguru.github.io/player-space/Getting-Started.html)
