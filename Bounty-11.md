@@ -29,7 +29,7 @@ We will build a wiki describing and relating the following projects:
 ## Bounty (Treasurer)
 * Address: https://bounty.cryptotech.guru/apps/3taMc9biFG3SzMoLhUCHycoeHyXJ/crowdfund
 * Currency Network: BTC
-* Status: Open
+* Status: Paid (txid: b856d71f4afd9bb9406faa44ebf7e9d45147e16d872b62d2c945700391d627ec)
 
 ## Deliverables (Keymaster)
 [wiki](https://github.com/cryptotechguru/Projects/wiki) created with these projects:
