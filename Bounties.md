@@ -12,7 +12,7 @@
 | [[Bounty-21]] | Triage    | [Develop GUI wallet for linux](https://github.com/cryptotechguru/Cryptonomicon/issues/21) |
 | [[Bounty-22]] | Triage    | [Develop GUI wallet for windows](https://github.com/cryptotechguru/Cryptonomicon/issues/22) |
 
-## legend
+## Stages
 
 | Status      | Assigned   | Description |
 | ------      | --------   | ----------- |
