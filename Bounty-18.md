@@ -22,7 +22,7 @@
 | ---- | --------------- | ------------ |
 | L    | 20/40           | 0.5          |
 
-TBD
+We plan to automate as much of the process as possible through scripting.
 
 ## Bounty (Treasurer)
 
