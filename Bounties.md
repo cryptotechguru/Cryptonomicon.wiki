@@ -1,4 +1,4 @@
-# Bounties
+# [Bounties](https://cryptotechguru.github.io/Cryptonomicon/Projects/Bounties/)
 
 | Bounty | Status | Discussion|
 | ------ | ------ | ------- |
