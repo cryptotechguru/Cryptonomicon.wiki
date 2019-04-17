@@ -6,11 +6,11 @@
 | [[Bounty-11]] | In Review | [Develop project pitches](https://github.com/cryptotechguru/Cryptonomicon/issues/11) |
 | [[Bounty-12]] | Completed | [Launch Cryptonomicon game](https://github.com/cryptotechguru/Cryptonomicon/issues/12) |
 | [[Bounty-13]] | Completed | [Select a multi-sig wallet for bounties](https://github.com/cryptotechguru/Cryptonomicon/issues/13) |
-| [[Bounty-18]] | WIP | [Rebrand blockchain](https://github.com/cryptotechguru/Cryptonomicon/issues/18) |
-| [[Bounty-19]] | WIP | [Deploy block explorer](https://github.com/cryptotechguru/Cryptonomicon/issues/19) |
-| [[Bounty-20]] | WIP | [Deploy stats site](https://github.com/cryptotechguru/Cryptonomicon/issues/20) |
-| [[Bounty-21]] | WIP | [Develop GUI wallet for linux](https://github.com/cryptotechguru/Cryptonomicon/issues/21) |
-| [[Bounty-22]] | WIP | [Develop GUI wallet for windows](https://github.com/cryptotechguru/Cryptonomicon/issues/22) |
+| [[Bounty-18]] | Triage    | [Rebrand blockchain](https://github.com/cryptotechguru/Cryptonomicon/issues/18) |
+| [[Bounty-19]] | Triage    | [Deploy block explorer](https://github.com/cryptotechguru/Cryptonomicon/issues/19) |
+| [[Bounty-20]] | Triage    | [Deploy stats site](https://github.com/cryptotechguru/Cryptonomicon/issues/20) |
+| [[Bounty-21]] | Triage    | [Develop GUI wallet for linux](https://github.com/cryptotechguru/Cryptonomicon/issues/21) |
+| [[Bounty-22]] | Triage    | [Develop GUI wallet for windows](https://github.com/cryptotechguru/Cryptonomicon/issues/22) |
 
 ## legend
 
