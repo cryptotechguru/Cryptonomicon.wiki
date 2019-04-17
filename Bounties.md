@@ -14,10 +14,11 @@
 
 ## legend
 
-| Status      | Description |
-| ------      | ----------- |
-| WIP         | Work-in-progress: requirements and estimate are still under negotiation |
-| Proposed    | Ready for funding |
-| In Progress | Development has started |
-| Completed   | Acceptance criteria met, bounty paid out |
-| Abandoned   | Will not complete |
+| Status      | Assigned   | Description |
+| ------      | --------   | ----------- |
+| Triage      | Gatekeeper | Proposal under development, requirements and estimate are under negotiation |
+| Proposed    | Treasurer  | Ready for funding |
+| In Progress | Keymaster  | Development has started |
+| In Review   | Gatekeeper | Verification and validation against acceptance criteria |
+| Completed   | Keymaster, Treasurer | Acceptance criteria met, bounty unlocked |
+| Abandoned   | n/a        | Will not complete |
