@@ -22,7 +22,9 @@
 | ---- | --------------- | ------------ |
 | L    | 20/40           | 0.5          |
 
-We plan to automate as much of the process as possible through scripting.
+The name used for the rebranding depends on the results of [[Vote-4]].
+
+We plan to automate as much of the process as possible through scripting. This approach allows us to get started before the vote is finished, or in the case of a change of name in the future.
 
 ## Bounty (Treasurer)
 
