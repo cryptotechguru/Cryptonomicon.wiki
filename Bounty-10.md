@@ -43,7 +43,7 @@ Estimate will include getting a continuous build of the core repo working on [Tr
 
 * Address: https://bounty.cryptotech.guru/apps/3kUMmjZNx1crPUDbFwZM7giL2noC/crowdfund
 * Currency Network: BTC
-* Status: Active
+* Status: Paid (txid: 85539f8f2b52f9426b3d6fe4af4ea184963bdcbb5abb02c7feef86c62662fa9d)
 
 ## Deliverables (Keymaster)
 
