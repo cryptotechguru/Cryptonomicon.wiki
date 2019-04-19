@@ -7,7 +7,7 @@ We currently have 2 decisions up for vote:
 
 Vote Tesseract Crypto! I'm not below using these status report in an open attempt to influence the masses! We have new players and we look forward to add votes for the blockchain name. Tesseract is currently the preferred name only by 1 vote!!
 
-To participate in the decisions you must first [JOIN THE GOVERNANCE GAME](https://github.com/cryptotechguru/player-space/blob/master/Getting-Started.md).
+To participate in the decisions you must first [JOIN THE GOVERNANCE GAME](https://github.com/cryptotechguru/Cryptonomicon/wiki/Cryptonomicon). David posted a new FAQ that explains it all: [What is the Cryptonomicon?](https://github.com/cryptotechguru/Cryptonomicon/wiki/Cryptonomicon)
 
 * Live list of project decisions up for vote: https://github.com/cryptotechguru/Cryptonomicon/wiki/Votes
 * Live status of project bounties being worked on: https://github.com/cryptotechguru/Cryptonomicon/projects/2
