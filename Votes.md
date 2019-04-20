@@ -16,5 +16,5 @@ You may change your vote at any time before the deadline.
 
 | Vote | Status | Summary | Result |
 | ---: | ------ | ------- | ------ |
-| [[Vote 4 ]] | voting | Select new name for blockchain project| TBD |
+| [[Vote 4 ]] | closed | Select new name for blockchain project| Tesseract |
 | [[Vote 14]] | voting | Decide on premine policy | TBD |
