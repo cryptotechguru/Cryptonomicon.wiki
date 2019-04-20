@@ -8,6 +8,7 @@
 | type     | multi-vote |
 | sponsor  | [@macterra](https://macterra.github.io/macterra-space) |
 | deadline | 2019.04.19 |
+| result   | Decrease premine |
 
 ## Options
 
@@ -28,7 +29,7 @@
 | @sanchopansa  |  0 |  0 |  0 |  0 |
 | @kinetic-311  |  0 |  0 |  0 |  0 |
 | @snappaz      | -1 | -1 | -1 | +1 |
-| **total**     | -3 | -1 | -2 | +3 |
+| **total**     | -3 | -1 | -3 | +3 |
  
 
  
