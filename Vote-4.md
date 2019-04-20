@@ -8,6 +8,7 @@
 | type     | multi-vote |
 | sponsor  | [@macterra](https://macterra.github.io/macterra-space) |
 | deadline | 2019.04.19 |
+| result   | Tesseract  |
 
 ## Options
 
@@ -31,7 +32,7 @@
 | @sanchopansa  |  0 |  0 |  0 |  0 |  0 |  0 |  0 |
 | @kinetic-311  | -1 | -1 | -1 | -1 | -1 | +1 | +1 |
 | @Snappaz      | -1 |  0 |  0 | +1 |  0 |  0 |  0 |
-| **total**     | -5 | -2 | -1 | -1 | -1 | -1 | +4 | 
+| **total**     | -5 | -2 | -1 | -2 | -1 | -1 | +4 | 
  
 
  
