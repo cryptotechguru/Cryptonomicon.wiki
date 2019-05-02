@@ -25,9 +25,9 @@
 | @flaxscrip    |  0 | +1 |
 | @manfretto    |  0 |  0 |
 | @sanchopansa  |  0 |  0 |
-| @kinetic-311  |  0 |  0 |
+| @kinetic-311  |  0 | +1 |
 | @snappaz      |  0 |  0 |
-| **total**     | +1 | +2 |
+| **total**     | +1 | +3 |
  
 
  
