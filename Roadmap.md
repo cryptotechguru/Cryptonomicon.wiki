@@ -18,6 +18,10 @@
 
 ### effort [estimate](http://estimate.bz/#/report/603)
 
-![effort estimate](https://i.imgur.com/ZKuptr0.png)
+![effort estimate](https://i.imgur.com/5yIab57.png)
+
+### schedule estimate 
+
+![schedule estimate](https://i.imgur.com/oJxS8qm.png)
 
 
