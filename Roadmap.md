@@ -1,4 +1,4 @@
-# Blockchain (codename: OCEAN)
+# Tesseract Blockchain 
 
 ## milestone: mainnet
 
@@ -20,6 +20,4 @@
 
 ![effort estimate](https://i.imgur.com/ZKuptr0.png)
 
-### schedule estimate
 
-![schedule estimate](https://i.imgur.com/33bjr4a.png)
