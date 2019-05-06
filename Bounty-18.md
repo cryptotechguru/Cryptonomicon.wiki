@@ -38,3 +38,6 @@ The result of [[Vote-4]] was to rebrand the blockchain to **Tesseract**.
 
 * We imported the [ocean-core repo](https://github.com/project-ocean/ocean-core) and rebranded it to [tesseract-core](https://github.com/cryptotechguru/tesseract-core)
 * We launched the Tesseract testnet and documented it on the [wiki](https://github.com/cryptotechguru/tesseract-core/wiki)
+
+### Payment request
+https://bounty.cryptotech.guru/payment-requests/86f06792-bd80-4a9d-ada7-0cd295ab1ac7
