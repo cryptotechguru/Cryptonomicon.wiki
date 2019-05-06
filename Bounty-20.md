@@ -12,7 +12,7 @@
 
 ## Requirements (Gatekeeper)
 
-1. Fork the [Equibit](https://github.com/Equibit) blockchain source code so we can continue development independently.
+1. Launch a stats site like [statoshi](https://statoshi.info) for Tesseract testnet 
 
 ## Estimate (Keymaster)
 
