@@ -41,3 +41,6 @@ The result of [[Vote-4]] was to rebrand the blockchain to **Tesseract**.
 
 ### Payment request
 https://bounty.cryptotech.guru/payment-requests/86f06792-bd80-4a9d-ada7-0cd295ab1ac7
+
+### Payment Txid
+BTC: 0196521c74910e53ad86fa0e12f84f1cd5547f1ae347b3ee5de2eb089612bf31
