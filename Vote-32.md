@@ -8,7 +8,8 @@
 | type     | multi-vote |
 | sponsor  | [@macterra](https://macterra.github.io/macterra-space) |
 | deadline | 2019.05.10 |
-| result   | TBD |
+| result   | 1 million |
+| status   | closed |
 
 ## Options
 
