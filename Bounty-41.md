@@ -22,9 +22,9 @@
 | L    | 20/40           | 0.5          |
 
 ## Bounty (Treasurer)
-* Address: TBD
+* Address: https://raw.githubusercontent.com/proftomwbell/Ulex/master/versions/1.1/ulex-europaeus.png
 * Network: BTC
-* Status: Triage
+* Status: Active
 
 ## Deliverables (Keymaster)
 
