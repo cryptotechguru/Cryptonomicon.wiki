@@ -22,7 +22,7 @@
 | L    | 20/40           | 0.5          |
 
 ## Bounty (Treasurer)
-* Address: https://raw.githubusercontent.com/proftomwbell/Ulex/master/versions/1.1/ulex-europaeus.png
+* Address: https://bounty.cryptotech.guru/apps/44eJdedLQotbHoY3qYW6usPQ8xZH/crowdfund
 * Network: BTC
 * Status: Active
 
