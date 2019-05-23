@@ -59,3 +59,7 @@ docker-compose up -d
 docker-compose logs -f
 ```
 Then navigate to `http://localhost:3001`. It will likely take more than 24 hours to index the testnet blockchain, depending on host hardware, bandwidth, and the current chain depth.
+
+### Issues
+
+We have opened several [known issues](https://github.com/cryptotechguru/tesseract-explorer/issues). We are happy to work with the Gatekeeper to negotiate which issues (if any) should be fixed for this bounty and which can be deferred.
