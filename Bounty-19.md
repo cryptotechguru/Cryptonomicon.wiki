@@ -20,7 +20,14 @@
 | ---- | --------------- | ------------ |
 | L    | 20/40           | 0.5          |
 
-TBD
+The plan involves:
+* investigating open source block explorers to adapt
+* we will look at:
+    * [esplora](https://github.com/Blockstream/esplora) from Blockstream
+    * [iquidus](https://github.com/iquidus/explorer) selected by Equibit
+* adapting the selected explorer for Tesseract
+* building an integrated docker-compose app for deployment in the cloud
+
 
 ## Bounty (Treasurer)
 
