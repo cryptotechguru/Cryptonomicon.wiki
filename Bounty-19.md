@@ -56,5 +56,6 @@ To run your own explorer:
 git clone https://github.com/cryptotechguru/explorer-docker.git
 cd explorer-docker
 docker-compose up -d
+docker-compose logs -f
 ```
 Then navigate to `http://localhost:3001`. It will likely take more than 24 hours to index the testnet blockchain, depending on host hardware, bandwidth, and the current chain depth.
