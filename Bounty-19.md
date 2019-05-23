@@ -46,3 +46,15 @@ The block explorer is online at http://explorer.tesseract-crypto.io/
 * [tesseract-explorer](https://github.com/cryptotechguru/tesseract-explorer) was adapted from [iquidus/explorer](https://github.com/iquidus/explorer).
 * A docker container is published at [tesseract-explorer](https://cloud.docker.com/u/macterra/repository/docker/macterra/tesseract-explorer)
 * [explorer-docker](https://github.com/cryptotechguru/explorer-docker) is a docker-compose app that integrates the explorer with a tesseract-node, a mongo database, and a database UI (for debugging).
+
+### Deployment Details
+
+* The Tesseract explorer is running on a minimal ($5/month) Docker Droplet in the [Digital Ocean](https://www.digitalocean.com/) cloud.
+
+To run your own explorer:
+```
+git clone https://github.com/cryptotechguru/explorer-docker.git
+cd explorer-docker
+docker-compose up
+```
+Then navigate to `http://localhost:3001`. It will likely take more than 24 hours to index the testnet blockchain, depending on host hardware, bandwidth, and the current chain depth.
