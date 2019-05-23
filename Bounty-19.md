@@ -30,4 +30,10 @@ TBD
 
 ## Deliverables (Keymaster)
 
-TBD
+The block explorer is online at http://explorer.tesseract-crypto.io/
+
+![Tesseract block explorer](https://user-images.githubusercontent.com/434644/58209220-9c50a880-7cb4-11e9-91ef-d567555ce2c7.png)
+
+### Implementation Details
+
+* [tesseract-explorer]() was forked from [iquidus]()
