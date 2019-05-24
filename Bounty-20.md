@@ -54,5 +54,9 @@ The Tesseract stashosi site is online at http://stats.tesseract-crypto.io
 
 ### Deployment Details
 
+The stats site is running the Google cloud on the same VM hosting the primary Tesseract testnet seed node.
+
 ### Issues
+
+Any issues with the stats site should be opened in [statoshi-site issues](https://github.com/cryptotechguru/statoshi-docker/issues/). We will help the Gatekeeper triage them to decide which should be fixed for this bounty and which can be deferred.
 
