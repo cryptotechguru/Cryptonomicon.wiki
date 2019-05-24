@@ -21,7 +21,7 @@
 | L    | 20/40           | 0.5          |
 
 Plan to deliver:
-1. Merge Jorgiminator's modifications from his statoshi branch of Equibit into tesseract-core.
+1. Merge Jorgeminator's modifications from his [statoshi fork](https://github.com/Jorgeminator/equibit-core) of equibit-core into tesseract-core.
 1. Publish a container of the statoshi-enabled tesseract-core.
 1. Research and containerize the statsd/Graphite/Grafana stack.
 1. Develop a docker-compose app that integrates Tesseract and Grafana.
@@ -42,3 +42,17 @@ The Tesseract stashosi site is online at http://stats.tesseract-crypto.io
 ![](https://user-images.githubusercontent.com/434644/58335281-3e84a380-7e0f-11e9-97ce-d09e58f815a1.png)
 
 ![](https://user-images.githubusercontent.com/434644/58335102-de8dfd00-7e0e-11e9-89f4-642c49e53965.png)
+
+### Implementation Details
+
+* The statoshi mods reside in the [statoshi](https://github.com/cryptotechguru/tesseract-core/tree/statoshi) branch of tesseract-core
+* The corresponding docker container is published at [macterra/tesseract-node:statoshi](https://cloud.docker.com/repository/docker/macterra/tesseract-node)
+* [statoshi-docker](https://github.com/cryptotechguru/statoshi-docker) was forked from https://github.com/hazelcast/docker-grafana-graphite and modified:
+    * imports all the dashboards from https://statoshi.info/
+    * container is published to [macterra/statoshi-site](https://cloud.docker.com/repository/docker/macterra/statoshi-site)
+    * a docker-compose app was added to integrate the Tesseract statoshi node
+
+### Deployment Details
+
+### Issues
+
