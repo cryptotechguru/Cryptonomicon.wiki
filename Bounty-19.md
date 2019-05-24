@@ -43,7 +43,7 @@ The block explorer is online at http://explorer.tesseract-crypto.io/
 
 ### Implementation Details
 
-* [tesseract-explorer](https://github.com/cryptotechguru/tesseract-explorer) was adapted from [iquidus/explorer](https://github.com/iquidus/explorer).
+* [tesseract-explorer](https://github.com/cryptotechguru/tesseract-explorer) was adapted from [iquidus/explorer](https://github.com/iquidus/explorer) (mainly containerized in the [docker](https://github.com/cryptotechguru/tesseract-explorer/tree/docker) branch).
 * A docker container is published at [tesseract-explorer](https://cloud.docker.com/u/macterra/repository/docker/macterra/tesseract-explorer)
 * [explorer-docker](https://github.com/cryptotechguru/explorer-docker) is a docker-compose app that integrates the explorer with a tesseract-node, a mongo database, and a database UI (for debugging).
 
