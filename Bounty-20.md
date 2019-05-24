@@ -20,7 +20,12 @@
 | ---- | --------------- | ------------ |
 | L    | 20/40           | 0.5          |
 
-TBD
+Plan to deliver:
+1. Merge Jorgiminator's modifications from his statoshi branch of Equibit into tesseract-core.
+1. Publish a container of the statoshi-enabled tesseract-core.
+1. Research and containerize the statsd/Graphite/Grafana stack.
+1. Develop a docker-compose app that integrates Tesseract and Grafana.
+1. Deploy and configure.
 
 ## Bounty (Treasurer)
 
