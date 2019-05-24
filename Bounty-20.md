@@ -35,4 +35,10 @@ Plan to deliver:
 
 ## Deliverables (Keymaster)
 
-TBD
+The Tesseract stashosi site is online at http://stats.tesseract-crypto.io
+
+![](https://user-images.githubusercontent.com/434644/58335330-607e2600-7e0f-11e9-8ce4-2ef0b681a574.png)
+
+![](https://user-images.githubusercontent.com/434644/58335281-3e84a380-7e0f-11e9-97ce-d09e58f815a1.png)
+
+![](https://user-images.githubusercontent.com/434644/58335102-de8dfd00-7e0e-11e9-89f4-642c49e53965.png)
