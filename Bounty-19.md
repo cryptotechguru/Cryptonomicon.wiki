@@ -31,7 +31,7 @@ The plan involves:
 
 ## Bounty (Treasurer)
 
-* Address: https://bounty.cryptotech.guru/TBD
+* Address: https://bounty.cryptotech.guru/apps/3R74Af3q8ALdpkvKmiRBwwVGuBGT/crowdfund
 * Currency Network: BTC
 * Status: WIP
 
