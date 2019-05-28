@@ -21,7 +21,11 @@
 | L    | 20/40           | 0.5          |
 
 Plan to deliver:
-TBD
+1. Re-implement the block subsidy function in the code
+1. Change the schedule from a logistic curve to a sinusoidal curve so that supply can be capped at exactly 21 million coins
+1. Fix the associated unit tests and functional tests
+1. Relaunch testnet because this is a change in consensus rules
+1. Reset the block explorer site (and possible the stats site)
 
 ## Bounty (Treasurer)
 
