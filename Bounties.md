@@ -12,7 +12,7 @@
 | [[Bounty-21]] | Triage    | [Develop GUI wallet for linux](https://github.com/cryptotechguru/Cryptonomicon/issues/21) |
 | [[Bounty-22]] | Triage    | [Develop GUI wallet for windows](https://github.com/cryptotechguru/Cryptonomicon/issues/22) |
 | [[Bounty-40]] | Triage    | [Modify block subsidy schedule](https://github.com/cryptotechguru/Cryptonomicon/issues/40) |
-| [[Bounty-41]] | Triage    | [Project Lexinomicon](https://github.com/cryptotechguru/Cryptonomicon/issues/41) |
+| [[Bounty-41]] | In Progress | [Project Lexinomicon](https://github.com/cryptotechguru/Cryptonomicon/issues/41) |
 
 ## Stages
 
