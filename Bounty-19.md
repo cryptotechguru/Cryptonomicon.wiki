@@ -63,3 +63,6 @@ Then navigate to `http://localhost:3001`. It will likely take more than 24 hours
 ### Issues
 
 We have opened several [known issues](https://github.com/cryptotechguru/tesseract-explorer/issues). We are happy to work with the Gatekeeper to negotiate which issues (if any) should be fixed for this bounty and which can be deferred.
+
+### Payment Request
+https://bounty.cryptotech.guru/payment-requests/e70af547-8fe8-4f6e-a15c-77bbf8253690
