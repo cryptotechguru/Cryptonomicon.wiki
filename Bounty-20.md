@@ -60,3 +60,5 @@ The stats site is running the Google cloud on the same VM hosting the primary Te
 
 Any issues with the stats site should be opened in [statoshi-site issues](https://github.com/cryptotechguru/statoshi-docker/issues/). We will help the Gatekeeper triage them to decide which should be fixed for this bounty and which can be deferred.
 
+### Payment Request
+https://bounty.cryptotech.guru/payment-requests/4f0833b7-25b9-42d2-a4df-2cc023fb2398
