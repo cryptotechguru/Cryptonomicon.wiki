@@ -33,7 +33,7 @@ The plan involves:
 
 * Address: https://bounty.cryptotech.guru/apps/3R74Af3q8ALdpkvKmiRBwwVGuBGT/crowdfund
 * Currency Network: BTC
-* Status: WIP (bounty 100% funded)
+* Status: Paid
 
 ## Deliverables (Keymaster)
 
